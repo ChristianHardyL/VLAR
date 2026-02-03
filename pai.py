@@ -101,15 +101,7 @@ def main():
                     "winrate": round((data["wins"] / data["games"]) * 100) if data["games"] > 0 else 0
                 }
                 for agent, data in top_three
-            ],
-            "all_agents": {
-                k: {
-                    "games": v["games"],
-                    "wins": v["wins"],
-                    "winrate": round((v["wins"] / v["games"]) * 100) if v["games"] > 0 else 0
-                }
-                for k, v in agent_stats.items() if v["games"] > 0
-            }
+            ]
         }
 
         all_results[player_id] = player_result
